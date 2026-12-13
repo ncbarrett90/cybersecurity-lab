@@ -1,6 +1,6 @@
 # Cybersecurity Lab
 
-> **Status: Retired.** Lab completed and torn down. Documentation preserved as portfolio reference. Current work continues in [kerflegal-lab](https://github.com/ncbarrett90/kerflegal-lab), a production-shaped Active Directory build modeling Microsoft's three-tier administrative model.
+> **Status: Retired.** Lab completed and torn down. Documentation preserved as portfolio reference. For current work, see my [repositories](https://github.com/ncbarrett90?tab=repositories).
 
 A completed home lab focused on cybersecurity, enterprise style network design, and IT best practices.
 
